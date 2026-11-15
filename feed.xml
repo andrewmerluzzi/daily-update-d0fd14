@@ -22,7 +22,29 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sat, 14 Nov 2026 16:34:31 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 15 Nov 2026 17:32:59 +0000</lastBuildDate>
+    <item>
+      <title>Daily Update — November 15, 2026</title>
+      <description>A short Sunday episode. In tech, new Ember numbers suggest most planned fossil plants could be beaten by renewables, and Azeem Azhar argues the real bottleneck is now finance, not technology. In AI in government, local officials debate quietly dropping the word 'AI', and Pennsylvania's new legislative majority, swept in partly on data center anger, lays out its agenda. The grab bag closes with the last Shakers and a cardinal's bulldozer-versus-road-grader take on two popes.
+
+In this episode:
+• The $22 billion question about AI self-improvement (Ember renewables data) — Exponential View (Azeem Azhar)
+• Does state-and-local AI need a rebrand? — Google Alert: Route Fifty
+• Data center outrage swept Pennsylvania Democrats into office. What comes next? — Google Alert: Route Fifty (via Inside Climate News)
+• Dispatch Faith: Sunday Reads (Shakers; Francis and Leo) — The Dispatch</description>
+      <itunes:summary>A short Sunday episode. In tech, new Ember numbers suggest most planned fossil plants could be beaten by renewables, and Azeem Azhar argues the real bottleneck is now finance, not technology. In AI in government, local officials debate quietly dropping the word 'AI', and Pennsylvania's new legislative majority, swept in partly on data center anger, lays out its agenda. The grab bag closes with the last Shakers and a cardinal's bulldozer-versus-road-grader take on two popes.
+
+In this episode:
+• The $22 billion question about AI self-improvement (Ember renewables data) — Exponential View (Azeem Azhar)
+• Does state-and-local AI need a rebrand? — Google Alert: Route Fifty
+• Data center outrage swept Pennsylvania Democrats into office. What comes next? — Google Alert: Route Fifty (via Inside Climate News)
+• Dispatch Faith: Sunday Reads (Shakers; Francis and Leo) — The Dispatch</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-11-15.mp3" length="6159042" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-11-15.mp3#6159042</guid>
+      <pubDate>Sun, 15 Nov 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>8:19</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily Update — November 14, 2026</title>
       <description>In tech, Azeem Azhar asks what it actually costs to 'make' a worker, human versus machine. In AI in government, Texas lawmakers file a bill for a standalone state Department of AI, and new data on one million job postings shows entry-level tech jobs shifting from writing code to answering for it. In the grab bag, Noah Smith explains why the midterms made him more optimistic about American politics.
