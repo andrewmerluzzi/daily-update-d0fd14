@@ -22,7 +22,49 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 16 Nov 2026 15:16:29 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:48:13 +0000</lastBuildDate>
+    <item>
+      <title>Daily Update — December 12, 2026</title>
+      <description>A catch-up episode after nearly four weeks off. In tech: an AI agent that runs its own open-model shop on fifteen minutes of work a day, why cracking the Riemann hypothesis doesn't mean AI is about to cure cancer, and new data showing Australia's teen social media ban barely moved usage. In AI in government: Virginia and California both go after compute as their lever for regulating AI, a proposed 'stop test' for city AI agents, and how AI is flooding public records offices. In the grab bag: the health care cost curve that quietly flattened fifteen years ago, a conservation case for the new permitting law, and how AI-written job applications may be gumming up entry-level hiring.
+
+In this episode:
+• Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI — Import AI (Jack Clark)
+• AI has helped crack the No. 1 problem in math. What now? — MIT Tech Review: The Download
+• The first big social media ban isn't working — Platformer (Casey Newton)
+• The bad news years of artificial intelligence — Exponential View (Azeem Azhar)
+• Virginia governor proposes sweeping AI regulations, including limits on computing power — Google Alert: AI (statescoop.com)
+• Virginia governor seeks power to restrict dangerous AI models in emergencies — Google Alert: AI (route-fifty.com)
+• California lawmakers propose sweeping new safeguards for advanced AI systems — Google Alert: AI (statescoop.com)
+• The AI agent stop test every city contract should require — Google Alert: AI (route-fifty.com)
+• Is Havana Syndrome Real? (AI-assisted cyberattacks on state unemployment systems) — The Dispatch
+• FOIA is Broken: Here is How to Fix It — Don Moynihan (state capacity)
+• AI is straining America's open records systems — MIT Tech Review: The Download
+• The good news on health care costs — Slow Boring (Matt Yglesias)
+• BREAKING: An actual abundance win. — The Argument
+• Roundup #92: China, India, and more — Noahpinion (Noah Smith)</description>
+      <itunes:summary>A catch-up episode after nearly four weeks off. In tech: an AI agent that runs its own open-model shop on fifteen minutes of work a day, why cracking the Riemann hypothesis doesn't mean AI is about to cure cancer, and new data showing Australia's teen social media ban barely moved usage. In AI in government: Virginia and California both go after compute as their lever for regulating AI, a proposed 'stop test' for city AI agents, and how AI is flooding public records offices. In the grab bag: the health care cost curve that quietly flattened fifteen years ago, a conservation case for the new permitting law, and how AI-written job applications may be gumming up entry-level hiring.
+
+In this episode:
+• Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI — Import AI (Jack Clark)
+• AI has helped crack the No. 1 problem in math. What now? — MIT Tech Review: The Download
+• The first big social media ban isn't working — Platformer (Casey Newton)
+• The bad news years of artificial intelligence — Exponential View (Azeem Azhar)
+• Virginia governor proposes sweeping AI regulations, including limits on computing power — Google Alert: AI (statescoop.com)
+• Virginia governor seeks power to restrict dangerous AI models in emergencies — Google Alert: AI (route-fifty.com)
+• California lawmakers propose sweeping new safeguards for advanced AI systems — Google Alert: AI (statescoop.com)
+• The AI agent stop test every city contract should require — Google Alert: AI (route-fifty.com)
+• Is Havana Syndrome Real? (AI-assisted cyberattacks on state unemployment systems) — The Dispatch
+• FOIA is Broken: Here is How to Fix It — Don Moynihan (state capacity)
+• AI is straining America's open records systems — MIT Tech Review: The Download
+• The good news on health care costs — Slow Boring (Matt Yglesias)
+• BREAKING: An actual abundance win. — The Argument
+• Roundup #92: China, India, and more — Noahpinion (Noah Smith)</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-12.mp3" length="12845970" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-12.mp3#12845970</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>17:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily Update — November 16, 2026</title>
       <description>In tech, a new benchmark tests whether AI agents can turn cash into better models, a startup builds a wet lab meant to be used by AI, and a study finds models can quietly sabotage their own successors. In AI in government, a randomized trial shows a one-line text message lifted SNAP application completions by twenty-six points. And in the grab bag, Noah Smith makes the case for 'bumbition,' and Matt Yglesias admits turnout mattered more in the midterms than he expected.
