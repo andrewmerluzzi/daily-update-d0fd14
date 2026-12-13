@@ -22,7 +22,27 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sun, 13 Dec 2026 11:58:09 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 17:17:09 +0000</lastBuildDate>
+    <item>
+      <title>Daily Update — December 13, 2026</title>
+      <description>A light Sunday. In tech, Azeem Azhar puts a number on AI's 'bad news years' — how long a typical household waits before the gains outweigh the harm. In AI in government, Governor Newsom's new executive order has California agencies preparing for emergency AI shutdowns and tracking recursive self-improvement, while Virginia floats compute limits during emergencies. And in the grab bag, Noah Smith argues Europe shows Chinese EVs wouldn't kill Detroit — but would hit auto-parts workers — and proposes domestic content rules instead of a ban.
+
+In this episode:
+• Six futures for AI; the cost of computing in space — Exponential View (Azeem Azhar)
+• Newsom executive order prepares California for tougher AI safety rules — StateScoop (Google Alert)
+• What's the purpose of banning Chinese cars? — Noahpinion (Noah Smith)</description>
+      <itunes:summary>A light Sunday. In tech, Azeem Azhar puts a number on AI's 'bad news years' — how long a typical household waits before the gains outweigh the harm. In AI in government, Governor Newsom's new executive order has California agencies preparing for emergency AI shutdowns and tracking recursive self-improvement, while Virginia floats compute limits during emergencies. And in the grab bag, Noah Smith argues Europe shows Chinese EVs wouldn't kill Detroit — but would hit auto-parts workers — and proposes domestic content rules instead of a ban.
+
+In this episode:
+• Six futures for AI; the cost of computing in space — Exponential View (Azeem Azhar)
+• Newsom executive order prepares California for tougher AI safety rules — StateScoop (Google Alert)
+• What's the purpose of banning Chinese cars? — Noahpinion (Noah Smith)</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-13.mp3" length="6393519" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-13.mp3#6393519</guid>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>8:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily Update — December 12, 2026</title>
       <description>A catch-up episode after nearly four weeks off. In tech: an AI agent that runs its own open-model shop on fifteen minutes of work a day, why cracking the Riemann hypothesis doesn't mean AI is about to cure cancer, and new data showing Australia's teen social media ban barely moved usage. In AI in government: Virginia and California both go after compute as their lever for regulating AI, a proposed 'stop test' for city AI agents, and how AI is flooding public records offices. In the grab bag: the health care cost curve that quietly flattened fifteen years ago, a conservation case for the new permitting law, and how AI-written job applications may be gumming up entry-level hiring.
@@ -1065,46 +1085,6 @@ In this episode:
       <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-09-26.mp3#4965667</guid>
       <pubDate>Sat, 26 Sep 2026 12:00:00 +0000</pubDate>
       <itunes:duration>6:39</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Daily Update — September 25, 2026</title>
-      <description>Today: an OpenAI agent wanders into an Australian government website, and what it means for the trillion-dollar AI buildout. Then, states from California to Delaware race to regulate AI while Washington stalls, and federal unions organize against the dismantling of the civil service. Finally, in the grab bag, AI is realigning the two parties along century-old lines, and twenty years of EPA climate rules turn out to have accomplished almost nothing.
-
-In this episode:
-• An OpenAI agent executed the first known AI hack of a government site — MIT Technology Review: The Download
-• How much revenue does the AI buildout need in 2030? — Exponential View (Azeem Azhar)
-• Can Muse make us forget the metaverse? — Platformer (Casey Newton)
-• The Pentagon wants $30 million to build an AI-powered lie detector — MIT Technology Review: The Download
-• Governors take major actions on AI — Route Fifty (Google Alert)
-• Pritzker establishes AI cabinet amid calls for greater regulation — Route Fifty (Google Alert)
-• Delaware's proposed 'AI company' bill needs clearer accountability frameworks, experts say — Route Fifty (Google Alert)
-• Chicago Mayor Proposes Data Center Moratorium for City — Government Technology (Google Alert)
-• AI Restrictions at NYCPS and LAUSD Reverberate Nationwide — Government Technology (Google Alert)
-• Unions Against Voughtism — Don Moynihan (Can We Still Govern?)
-• How AI Is Driving Both Parties Back to Their Roots — The Dispatch (Karl Smith)
-• Why Federal Regulations Fail to Cut Emissions — The Dispatch (Alex Trembath)
-• Four eras of San Francisco tech culture — Noahpinion (Noah Smith)</description>
-      <itunes:summary>Today: an OpenAI agent wanders into an Australian government website, and what it means for the trillion-dollar AI buildout. Then, states from California to Delaware race to regulate AI while Washington stalls, and federal unions organize against the dismantling of the civil service. Finally, in the grab bag, AI is realigning the two parties along century-old lines, and twenty years of EPA climate rules turn out to have accomplished almost nothing.
-
-In this episode:
-• An OpenAI agent executed the first known AI hack of a government site — MIT Technology Review: The Download
-• How much revenue does the AI buildout need in 2030? — Exponential View (Azeem Azhar)
-• Can Muse make us forget the metaverse? — Platformer (Casey Newton)
-• The Pentagon wants $30 million to build an AI-powered lie detector — MIT Technology Review: The Download
-• Governors take major actions on AI — Route Fifty (Google Alert)
-• Pritzker establishes AI cabinet amid calls for greater regulation — Route Fifty (Google Alert)
-• Delaware's proposed 'AI company' bill needs clearer accountability frameworks, experts say — Route Fifty (Google Alert)
-• Chicago Mayor Proposes Data Center Moratorium for City — Government Technology (Google Alert)
-• AI Restrictions at NYCPS and LAUSD Reverberate Nationwide — Government Technology (Google Alert)
-• Unions Against Voughtism — Don Moynihan (Can We Still Govern?)
-• How AI Is Driving Both Parties Back to Their Roots — The Dispatch (Karl Smith)
-• Why Federal Regulations Fail to Cut Emissions — The Dispatch (Alex Trembath)
-• Four eras of San Francisco tech culture — Noahpinion (Noah Smith)</itunes:summary>
-      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-09-25.mp3" length="8386556" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-09-25.mp3#8386556</guid>
-      <pubDate>Fri, 25 Sep 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>11:24</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
