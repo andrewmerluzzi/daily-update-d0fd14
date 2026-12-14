@@ -22,7 +22,27 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sun, 13 Dec 2026 17:17:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:03:15 +0000</lastBuildDate>
+    <item>
+      <title>Daily Update — December 14, 2026</title>
+      <description>A short one today. In tech, Jeff Ding of ChinAI makes a deliberately contrarian, debate-style case against chip export controls, built on the tradeoff between staying ahead of China and keeping any influence over it. AI in government is quiet. In the grab bag, Matt Yglesias argues that Alexandria Ocasio-Cortez stepping back from 2028 exposes the Bernie movement's succession problem, plus a sobering data point from The Dispatch on how X's recommendation system spread footage of the Milwaukee mosque attack.
+
+In this episode:
+• ChinAI #385: The Rigorous Case Against Chip Export Controls — ChinAI (Jeff Ding)
+• The left's Bernie succession crisis — Slow Boring (Matt Yglesias)
+• Trump Remakes the G20 — The Dispatch</description>
+      <itunes:summary>A short one today. In tech, Jeff Ding of ChinAI makes a deliberately contrarian, debate-style case against chip export controls, built on the tradeoff between staying ahead of China and keeping any influence over it. AI in government is quiet. In the grab bag, Matt Yglesias argues that Alexandria Ocasio-Cortez stepping back from 2028 exposes the Bernie movement's succession problem, plus a sobering data point from The Dispatch on how X's recommendation system spread footage of the Milwaukee mosque attack.
+
+In this episode:
+• ChinAI #385: The Rigorous Case Against Chip Export Controls — ChinAI (Jeff Ding)
+• The left's Bernie succession crisis — Slow Boring (Matt Yglesias)
+• Trump Remakes the G20 — The Dispatch</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-14.mp3" length="5828018" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-14.mp3#5828018</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>7:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily Update — December 13, 2026</title>
       <description>A light Sunday. In tech, Azeem Azhar puts a number on AI's 'bad news years' — how long a typical household waits before the gains outweigh the harm. In AI in government, Governor Newsom's new executive order has California agencies preparing for emergency AI shutdowns and tracking recursive self-improvement, while Virginia floats compute limits during emergencies. And in the grab bag, Noah Smith argues Europe shows Chinese EVs wouldn't kill Detroit — but would hit auto-parts workers — and proposes domestic content rules instead of a ban.
@@ -1061,30 +1081,6 @@ In this episode:
       <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-09-27.mp3#5021776</guid>
       <pubDate>Sun, 27 Sep 2026 12:00:00 +0000</pubDate>
       <itunes:duration>6:44</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Daily Update — September 26, 2026</title>
-      <description>Today: a viral shopping agent named Muse raises the question of who AI assistants actually work for, and a sharp theory about why large language models might be flattening creativity across science and art. Then, AI in government — Oregon's new executive order on frontier AI procurement, a Gates Foundation warning about AI systems that remember too much about students, and California's two-hundred-million-dollar push to bring AI to its community colleges. No grab bag segment today; nothing in the inbox cleared the bar.
-
-In this episode:
-• Your agent, whose interests? — Exponential View (Azeem Azhar)
-• Safety in numbness — Exponential View (Azeem Azhar)
-• Oregon Is Latest State to Move on Frontier AI Regulation — Government Technology
-• AI's Memory Capabilities Have Implications for K-12 — Government Technology
-• California Colleges Request $200M for AI Adoption — Government Technology</description>
-      <itunes:summary>Today: a viral shopping agent named Muse raises the question of who AI assistants actually work for, and a sharp theory about why large language models might be flattening creativity across science and art. Then, AI in government — Oregon's new executive order on frontier AI procurement, a Gates Foundation warning about AI systems that remember too much about students, and California's two-hundred-million-dollar push to bring AI to its community colleges. No grab bag segment today; nothing in the inbox cleared the bar.
-
-In this episode:
-• Your agent, whose interests? — Exponential View (Azeem Azhar)
-• Safety in numbness — Exponential View (Azeem Azhar)
-• Oregon Is Latest State to Move on Frontier AI Regulation — Government Technology
-• AI's Memory Capabilities Have Implications for K-12 — Government Technology
-• California Colleges Request $200M for AI Adoption — Government Technology</itunes:summary>
-      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-09-26.mp3" length="4965667" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-09-26.mp3#4965667</guid>
-      <pubDate>Sat, 26 Sep 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>6:39</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
