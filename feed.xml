@@ -22,7 +22,37 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 14 Dec 2026 15:03:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:07:31 +0000</lastBuildDate>
+    <item>
+      <title>Daily Update — December 15, 2026</title>
+      <description>Tech: an open-source AI hacking tool is linked to breaches at nearly eighty government agencies, and AI labs' cryptography findings start to ripple outward. AI in Government: New York orders utilities onto post-quantum encryption by March, New York City's consumer protection chief makes the case for local AI enforcement, an Arkansas survey shows employees using AI with no policies in place, plus the administration's disaster-aid cutoff to Minnesota. The Grab Bag: Matt Yglesias on why the Industrial Revolution really did raise living standards, and what that means for AI, plus Noah Smith's one trick for litter-training a rabbit.
+
+In this episode:
+• Hackers Used AI To Breach Government Agencies — The Dispatch
+• New York orders utilities to strengthen encryption amid AI-driven cybersecurity concerns — Google Alert: StateScoop
+• Opinion: DC is asleep at the wheel. NYC is driving AI accountability forward. — Google Alert: Route Fifty
+• Many local governments in Arkansas lack formal AI plan, survey shows — Google Alert: Route Fifty
+• Trump's War Against Minnesota — Don Moynihan (state capacity)
+• NSF confirms funding drop amid new initiatives — AIP Science Policy News
+• Yes, the Industrial Revolution raised living standards — Slow Boring (Matt Yglesias)
+• How to Take Care of Rabbits — Noahpinion (Noah Smith)</description>
+      <itunes:summary>Tech: an open-source AI hacking tool is linked to breaches at nearly eighty government agencies, and AI labs' cryptography findings start to ripple outward. AI in Government: New York orders utilities onto post-quantum encryption by March, New York City's consumer protection chief makes the case for local AI enforcement, an Arkansas survey shows employees using AI with no policies in place, plus the administration's disaster-aid cutoff to Minnesota. The Grab Bag: Matt Yglesias on why the Industrial Revolution really did raise living standards, and what that means for AI, plus Noah Smith's one trick for litter-training a rabbit.
+
+In this episode:
+• Hackers Used AI To Breach Government Agencies — The Dispatch
+• New York orders utilities to strengthen encryption amid AI-driven cybersecurity concerns — Google Alert: StateScoop
+• Opinion: DC is asleep at the wheel. NYC is driving AI accountability forward. — Google Alert: Route Fifty
+• Many local governments in Arkansas lack formal AI plan, survey shows — Google Alert: Route Fifty
+• Trump's War Against Minnesota — Don Moynihan (state capacity)
+• NSF confirms funding drop amid new initiatives — AIP Science Policy News
+• Yes, the Industrial Revolution raised living standards — Slow Boring (Matt Yglesias)
+• How to Take Care of Rabbits — Noahpinion (Noah Smith)</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-15.mp3" length="8257719" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-15.mp3#8257719</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>11:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily Update — December 14, 2026</title>
       <description>A short one today. In tech, Jeff Ding of ChinAI makes a deliberately contrarian, debate-style case against chip export controls, built on the tradeoff between staying ahead of China and keeping any influence over it. AI in government is quiet. In the grab bag, Matt Yglesias argues that Alexandria Ocasio-Cortez stepping back from 2028 exposes the Bernie movement's succession problem, plus a sobering data point from The Dispatch on how X's recommendation system spread footage of the Milwaukee mosque attack.
@@ -1061,26 +1091,6 @@ In this episode:
       <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-09-28.mp3#5520819</guid>
       <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
       <itunes:duration>7:26</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Daily Update — September 27, 2026</title>
-      <description>Today: Azeem Azhar pushes back on the idea that AI agents deserve their own theory of mind, and argues that creating new moral subjects isn't a corporation's call to make. AI in government is quiet today, nothing new to report. And in the grab bag, Noah Smith surveys the case against an imminent intelligence explosion, with striking numbers from OpenAI and Anthropic, plus a sharp essay on parents across the political spectrum using their kids' education to make a point.
-
-In this episode:
-• The pros and cons of collective AI — Exponential View (Azeem Azhar)
-• Where's the "intelligence explosion"? — Noahpinion (Noah Smith)
-• The Point of (Religious) Education — The Dispatch</description>
-      <itunes:summary>Today: Azeem Azhar pushes back on the idea that AI agents deserve their own theory of mind, and argues that creating new moral subjects isn't a corporation's call to make. AI in government is quiet today, nothing new to report. And in the grab bag, Noah Smith surveys the case against an imminent intelligence explosion, with striking numbers from OpenAI and Anthropic, plus a sharp essay on parents across the political spectrum using their kids' education to make a point.
-
-In this episode:
-• The pros and cons of collective AI — Exponential View (Azeem Azhar)
-• Where's the "intelligence explosion"? — Noahpinion (Noah Smith)
-• The Point of (Religious) Education — The Dispatch</itunes:summary>
-      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-09-27.mp3" length="5021776" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-09-27.mp3#5021776</guid>
-      <pubDate>Sun, 27 Sep 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>6:44</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
