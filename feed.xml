@@ -22,7 +22,27 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Wed, 16 Dec 2026 15:06:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:02:50 +0000</lastBuildDate>
+    <item>
+      <title>Daily Update — December 17, 2026</title>
+      <description>A short one today. Tech is quiet, so the main event is in AI in government: four state attorneys general, two from each party, sue nine American and Chinese AI labs and ask a court to treat frontier model development like handling explosives. The grab bag: Matt Yglesias on news stories that insinuate instead of argue, using Medicare for All and insurance-industry PAC money as his example, and Noah Smith's case that America's real edge is adaptability.
+
+In this episode:
+• Attorneys General Sue AI Companies (Morning Dispatch) — The Dispatch
+• Writers, just say what you mean — Slow Boring (Matt Yglesias)
+• America, the adaptable nation — Noahpinion (Noah Smith)</description>
+      <itunes:summary>A short one today. Tech is quiet, so the main event is in AI in government: four state attorneys general, two from each party, sue nine American and Chinese AI labs and ask a court to treat frontier model development like handling explosives. The grab bag: Matt Yglesias on news stories that insinuate instead of argue, using Medicare for All and insurance-industry PAC money as his example, and Noah Smith's case that America's real edge is adaptability.
+
+In this episode:
+• Attorneys General Sue AI Companies (Morning Dispatch) — The Dispatch
+• Writers, just say what you mean — Slow Boring (Matt Yglesias)
+• America, the adaptable nation — Noahpinion (Noah Smith)</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-17.mp3" length="5259698" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-17.mp3#5259698</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>7:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily Update — December 16, 2026</title>
       <description>Tech: OpenAI's Skydive lets you drive your computer by voice, Google's new Gemini agent misfires, and Azeem Azhar tracks a sharp rise in official cyber warnings. AI in government: AI agents hijacking state unemployment systems, a messy interim report on Medicare's AI-assisted prior authorization pilot, and OpenAI and Mark Carney pitching new AI oversight bodies. The grab bag: the first FDA-approved multi-cancer blood test and what it does and doesn't prove, plus Roger Pielke Jr. on how treating fossil fuels as the enemy backfired.
@@ -1059,42 +1079,6 @@ In this episode:
       <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-01.mp3#7502886</guid>
       <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
       <itunes:duration>10:11</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Daily Update — September 30, 2026</title>
-      <description>AI companies claim scientific and mathematical breakthroughs while critics push back hard, and Anthropic files to go public with an existential-risk warning buried in its own paperwork. New York City subpoenas Elon Musk's AI company, Washington stages a lot of AI theater, and states quietly do the real regulatory work. And two contrarian takes upend conventional wisdom on class sizes and how kids learn.
-
-In this episode:
-• When can we say AI made a scientific discovery? — MIT Tech Review: The Download
-• The first existential IPO — Exponential View (Azeem Azhar)
-• OpenAI connects the Dots — Platformer (Casey Newton)
-• "We're not going to shoot ourselves in the foot" over hack fallout, says OpenAI's chief research officer — MIT Tech Review: The Download
-• The New York City Council has subpoenaed Elon Musk's SpaceXAI — Google Alert: AI (route-fifty.com)
-• Europe's Populists Near Power (America.gov chatbot, AI accord, "Super Intelligence" order) — The Dispatch
-• Why State CIOs Find Themselves in the AI Data Center Debate — Google Alert: AI (govtech.com)
-• Is Connecticut Writing the AI Regulations Major Companies Want? — Google Alert: AI (govtech.com)
-• Stop spending money on smaller classes — Noahpinion (Noah Smith)
-• Math needs a phonics-style reckoning — Slow Boring (Matt Yglesias)
-• The truth about rich people in America — Slow Boring (Matt Yglesias)</description>
-      <itunes:summary>AI companies claim scientific and mathematical breakthroughs while critics push back hard, and Anthropic files to go public with an existential-risk warning buried in its own paperwork. New York City subpoenas Elon Musk's AI company, Washington stages a lot of AI theater, and states quietly do the real regulatory work. And two contrarian takes upend conventional wisdom on class sizes and how kids learn.
-
-In this episode:
-• When can we say AI made a scientific discovery? — MIT Tech Review: The Download
-• The first existential IPO — Exponential View (Azeem Azhar)
-• OpenAI connects the Dots — Platformer (Casey Newton)
-• "We're not going to shoot ourselves in the foot" over hack fallout, says OpenAI's chief research officer — MIT Tech Review: The Download
-• The New York City Council has subpoenaed Elon Musk's SpaceXAI — Google Alert: AI (route-fifty.com)
-• Europe's Populists Near Power (America.gov chatbot, AI accord, "Super Intelligence" order) — The Dispatch
-• Why State CIOs Find Themselves in the AI Data Center Debate — Google Alert: AI (govtech.com)
-• Is Connecticut Writing the AI Regulations Major Companies Want? — Google Alert: AI (govtech.com)
-• Stop spending money on smaller classes — Noahpinion (Noah Smith)
-• Math needs a phonics-style reckoning — Slow Boring (Matt Yglesias)
-• The truth about rich people in America — Slow Boring (Matt Yglesias)</itunes:summary>
-      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-09-30.mp3" length="5996979" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-09-30.mp3#5996979</guid>
-      <pubDate>Wed, 30 Sep 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>8:05</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
