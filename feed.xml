@@ -22,7 +22,39 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 17 Dec 2026 15:02:50 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:05:18 +0000</lastBuildDate>
+    <item>
+      <title>Daily Update — December 18, 2026</title>
+      <description>Tech: Casey Newton's 2027 predictions, including AI labs starting to measure recursive self-improvement, and a proposed kill switch for chips that end up in China. AI in government: four states ask a federal judge to put court-appointed monitors on frontier AI labs, senators push for mandatory model testing, and a case for a federal 'moonshot factory' for domestic policy. Grab bag: why indexing tax brackets to inflation in 1981 may be the most underrated policy of the era, and the 'bootleggers and Baptists' coalition going after Chilean farmed salmon.
+
+In this episode:
+• 7 predictions for 2027 — Platformer (Casey Newton)
+• Will the Pretti Murder Charges Stick? (Lutnick on chips) — The Dispatch
+• New Mexico leads lawsuit against major AI companies for developing 'high-risk' models — Google Alert: AI (route-fifty.com)
+• Four States Suing Massive AI Companies — Google Alert: AI (govtech.com)
+• Lawmakers signal aim for greater frontier AI model evaluation funding next year — Google Alert: AI (govexec.com)
+• Google agrees to $1 billion settlement, will let schools opt out of AI search features — Google Alert: AI (route-fifty.com)
+• The federal government needs a moonshot factory — Don Moynihan (state capacity)
+• The most underrated policy change of my lifetime — Slow Boring (Matt Yglesias)
+• Bootleggers, Baptists, and Chilean Salmon — The Dispatch</description>
+      <itunes:summary>Tech: Casey Newton's 2027 predictions, including AI labs starting to measure recursive self-improvement, and a proposed kill switch for chips that end up in China. AI in government: four states ask a federal judge to put court-appointed monitors on frontier AI labs, senators push for mandatory model testing, and a case for a federal 'moonshot factory' for domestic policy. Grab bag: why indexing tax brackets to inflation in 1981 may be the most underrated policy of the era, and the 'bootleggers and Baptists' coalition going after Chilean farmed salmon.
+
+In this episode:
+• 7 predictions for 2027 — Platformer (Casey Newton)
+• Will the Pretti Murder Charges Stick? (Lutnick on chips) — The Dispatch
+• New Mexico leads lawsuit against major AI companies for developing 'high-risk' models — Google Alert: AI (route-fifty.com)
+• Four States Suing Massive AI Companies — Google Alert: AI (govtech.com)
+• Lawmakers signal aim for greater frontier AI model evaluation funding next year — Google Alert: AI (govexec.com)
+• Google agrees to $1 billion settlement, will let schools opt out of AI search features — Google Alert: AI (route-fifty.com)
+• The federal government needs a moonshot factory — Don Moynihan (state capacity)
+• The most underrated policy change of my lifetime — Slow Boring (Matt Yglesias)
+• Bootleggers, Baptists, and Chilean Salmon — The Dispatch</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-18.mp3" length="9754222" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-18.mp3#9754222</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>13:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily Update — December 17, 2026</title>
       <description>A short one today. Tech is quiet, so the main event is in AI in government: four state attorneys general, two from each party, sue nine American and Chinese AI labs and ask a court to treat frontier model development like handling explosives. The grab bag: Matt Yglesias on news stories that insinuate instead of argue, using Medicare for All and insurance-industry PAC money as his example, and Noah Smith's case that America's real edge is adaptability.
@@ -1049,36 +1081,6 @@ In this episode:
       <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-02.mp3#7313863</guid>
       <pubDate>Fri, 02 Oct 2026 12:00:00 +0000</pubDate>
       <itunes:duration>9:55</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Daily Update — October 01, 2026</title>
-      <description>Today: an AI tool that reconstructs images straight from brain scans, plus small batteries that could quietly ease grid strain. Then, AI in government — a bacteria test that drops from five days to two hours, a county that went from auditing two percent of 911 calls to one hundred percent, and the FTC's new investigation into the big AI labs. Finally, the grab bag: a revisionist case for why America really lost Afghanistan, and new data on where AI anxiety and AI job losses are actually showing up.
-
-In this episode:
-• An AI "mind-reading" tool can reconstruct what you're looking at based on a brain scan — MIT Technology Review: The Download
-• How smaller, distributed batteries could help the grid — MIT Technology Review: The Download
-• Southern Illinois University Uses AI to Speed Bacteria Detection — Google Alert: AI (govtech.com)
-• Lake County, Ohio, Adds AI to Emergency Medical Dispatch — Google Alert: AI (govtech.com)
-• NASCIO Honors 11 State Technology Projects for Innovation — Google Alert: AI (govtech.com)
-• Who lost Afghanistan? — Slow Boring (Matt Yglesias)
-• Roundup #89: It isn't X, it's Y — Noahpinion (Noah Smith)
-• The Cornell Case Gets a Second Look — The Dispatch</description>
-      <itunes:summary>Today: an AI tool that reconstructs images straight from brain scans, plus small batteries that could quietly ease grid strain. Then, AI in government — a bacteria test that drops from five days to two hours, a county that went from auditing two percent of 911 calls to one hundred percent, and the FTC's new investigation into the big AI labs. Finally, the grab bag: a revisionist case for why America really lost Afghanistan, and new data on where AI anxiety and AI job losses are actually showing up.
-
-In this episode:
-• An AI "mind-reading" tool can reconstruct what you're looking at based on a brain scan — MIT Technology Review: The Download
-• How smaller, distributed batteries could help the grid — MIT Technology Review: The Download
-• Southern Illinois University Uses AI to Speed Bacteria Detection — Google Alert: AI (govtech.com)
-• Lake County, Ohio, Adds AI to Emergency Medical Dispatch — Google Alert: AI (govtech.com)
-• NASCIO Honors 11 State Technology Projects for Innovation — Google Alert: AI (govtech.com)
-• Who lost Afghanistan? — Slow Boring (Matt Yglesias)
-• Roundup #89: It isn't X, it's Y — Noahpinion (Noah Smith)
-• The Cornell Case Gets a Second Look — The Dispatch</itunes:summary>
-      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-01.mp3" length="7502886" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-01.mp3#7502886</guid>
-      <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>10:11</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
