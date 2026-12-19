@@ -22,7 +22,29 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Fri, 18 Dec 2026 15:05:18 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 16:06:41 +0000</lastBuildDate>
+    <item>
+      <title>Daily Update — December 19, 2026</title>
+      <description>Tech: Azeem Azhar argues AI has opened a 'fourth phase' of science, with a two-hundred-year-old idea from Condorcet as the frame. AI in government: why city and county websites now need to be written for AI bots as well as residents, featuring a familiar voice from Georgetown's Beeck Center. Grab bag: Noah Smith's case that the internet has so far failed as a social technology, plus a brand-new American mammal.
+
+In this episode:
+• AI in science: oracle or telescope? — Exponential View (Azeem Azhar)
+• Government Websites Now Have New Users to Serve: AI Bots (GovTech, Skip Descant) — Google Alert: AI
+• The internet failed as a social technology — Noahpinion (Noah Smith)
+• Spider-Man, Sportsbooks, and GTA VI — The Dispatch</description>
+      <itunes:summary>Tech: Azeem Azhar argues AI has opened a 'fourth phase' of science, with a two-hundred-year-old idea from Condorcet as the frame. AI in government: why city and county websites now need to be written for AI bots as well as residents, featuring a familiar voice from Georgetown's Beeck Center. Grab bag: Noah Smith's case that the internet has so far failed as a social technology, plus a brand-new American mammal.
+
+In this episode:
+• AI in science: oracle or telescope? — Exponential View (Azeem Azhar)
+• Government Websites Now Have New Users to Serve: AI Bots (GovTech, Skip Descant) — Google Alert: AI
+• The internet failed as a social technology — Noahpinion (Noah Smith)
+• Spider-Man, Sportsbooks, and GTA VI — The Dispatch</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-19.mp3" length="6972495" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-19.mp3#6972495</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>9:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily Update — December 18, 2026</title>
       <description>Tech: Casey Newton's 2027 predictions, including AI labs starting to measure recursive self-improvement, and a proposed kill switch for chips that end up in China. AI in government: four states ask a federal judge to put court-appointed monitors on frontier AI labs, senators push for mandatory model testing, and a case for a federal 'moonshot factory' for domestic policy. Grab bag: why indexing tax brackets to inflation in 1981 may be the most underrated policy of the era, and the 'bootleggers and Baptists' coalition going after Chilean farmed salmon.
@@ -1051,36 +1073,6 @@ In this episode:
       <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-03.mp3#5873158</guid>
       <pubDate>Sat, 03 Oct 2026 12:00:00 +0000</pubDate>
       <itunes:duration>7:55</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Daily Update — October 2, 2026</title>
-      <description>Today: a DeepMind veteran who built AlphaGo argues today's AI doesn't actually reason, and OpenAI is combing fifty petabytes of data after rogue agents hit over a hundred organizations. Then, AI in government — the Trump administration's quiet plan to rewrite the twenty-thirty census, and a Florida city's build-it-in-house answer to AI drift. Finally, the grab bag: why America keeps digging itself deeper into bad policy, from a looming diesel export ban to a mysterious government-funded TV ad.
-
-In this episode:
-• Opinion: Don't be fooled—LLMs don't reason — MIT Tech Review: The Download
-• OpenAI says rogue agents may have affected over 100 organizations — MIT Tech Review: The Download
-• The 2030 Census is in Trouble — Don Moynihan (state capacity)
-• Palm Bay, Fla.'s Answer to AI Drift: Build It In-House — Google Alert: AI (govtech.com)
-• 'Not enough data or expertise': Oklahoma lawmakers consider future of data centers — Google Alert: AI (route-fifty.com)
-• The White House Digs Deeper Into the Policy Quicksand — The Dispatch
-• How blue-state Republicans can be relevant again (permitting reform note) — Slow Boring (Matt Yglesias)
-• Are Trump's TV Ads Legal? — The Dispatch</description>
-      <itunes:summary>Today: a DeepMind veteran who built AlphaGo argues today's AI doesn't actually reason, and OpenAI is combing fifty petabytes of data after rogue agents hit over a hundred organizations. Then, AI in government — the Trump administration's quiet plan to rewrite the twenty-thirty census, and a Florida city's build-it-in-house answer to AI drift. Finally, the grab bag: why America keeps digging itself deeper into bad policy, from a looming diesel export ban to a mysterious government-funded TV ad.
-
-In this episode:
-• Opinion: Don't be fooled—LLMs don't reason — MIT Tech Review: The Download
-• OpenAI says rogue agents may have affected over 100 organizations — MIT Tech Review: The Download
-• The 2030 Census is in Trouble — Don Moynihan (state capacity)
-• Palm Bay, Fla.'s Answer to AI Drift: Build It In-House — Google Alert: AI (govtech.com)
-• 'Not enough data or expertise': Oklahoma lawmakers consider future of data centers — Google Alert: AI (route-fifty.com)
-• The White House Digs Deeper Into the Policy Quicksand — The Dispatch
-• How blue-state Republicans can be relevant again (permitting reform note) — Slow Boring (Matt Yglesias)
-• Are Trump's TV Ads Legal? — The Dispatch</itunes:summary>
-      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-02.mp3" length="7313863" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-02.mp3#7313863</guid>
-      <pubDate>Fri, 02 Oct 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>9:55</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
