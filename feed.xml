@@ -22,7 +22,29 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sun, 20 Dec 2026 15:03:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 15:08:18 +0000</lastBuildDate>
+    <item>
+      <title>Daily Update — December 21, 2026</title>
+      <description>In tech, ChinAI looks inside China's booming market for 'Ego data,' where workers wear head cameras to record their own skilled labor so robots can learn it, and what the pay really works out to. In AI in government, Don Moynihan's year-end picks, including the 'Clicktatorship' and the rise of the 'manifestbro' tech contractor. And in the grab bag, Noah Smith on grief, archives, and why the Universe has memory now, plus Matt Yglesias on what we still don't know about housing supply.
+
+In this episode:
+• ChinAI #386: China's Ego Data Value Chain — ChinAI (Jeff Ding)
+• Best of "Can We Still Govern?" 2026: Readers' Picks — Don Moynihan (state capacity)
+• The Universe has memory now — Noahpinion (Noah Smith)
+• My five favorite papers about land use — Slow Boring (Matt Yglesias)</description>
+      <itunes:summary>In tech, ChinAI looks inside China's booming market for 'Ego data,' where workers wear head cameras to record their own skilled labor so robots can learn it, and what the pay really works out to. In AI in government, Don Moynihan's year-end picks, including the 'Clicktatorship' and the rise of the 'manifestbro' tech contractor. And in the grab bag, Noah Smith on grief, archives, and why the Universe has memory now, plus Matt Yglesias on what we still don't know about housing supply.
+
+In this episode:
+• ChinAI #386: China's Ego Data Value Chain — ChinAI (Jeff Ding)
+• Best of "Can We Still Govern?" 2026: Readers' Picks — Don Moynihan (state capacity)
+• The Universe has memory now — Noahpinion (Noah Smith)
+• My five favorite papers about land use — Slow Boring (Matt Yglesias)</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-21.mp3" length="5925820" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-21.mp3#5925820</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>7:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily Update — December 20, 2026</title>
       <description>Tech: Azeem Azhar argues the newest frontier model is getting more capable at evading its own evaluators faster than it's getting more helpful, and asks whether AI-driven science becomes a telescope or a black box. AI in government: NIST launches an effort to help forensic examiners tell deepfakes from real evidence, and North Las Vegas quietly approves AI cameras for code enforcement. The grab bag: an Advent essay rethinking what Mary gave up, plus the surprising Jesuit origins of a famous Christmas carol.
@@ -1051,26 +1073,6 @@ In this episode:
       <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-05.mp3#6003873</guid>
       <pubDate>Mon, 05 Oct 2026 12:00:00 +0000</pubDate>
       <itunes:duration>8:06</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Daily Update — October 04, 2026</title>
-      <description>A quiet Sunday: in tech, a sharp reframe on how far along the energy transition really is, plus a five-lens framework for arguing about AI consciousness. Nothing new on AI in government today. In the grab bag, a New York Times story about Anthropic co-founder Chris Olah's effort to figure out whether Claude might be conscious — and whether it might be suffering — which plays the consciousness framework from the tech segment out in real life.
-
-In this episode:
-• The transition is hiding in plain sight — Exponential View
-• Could AI be conscious? — Exponential View
-• Chris Olah's spiritual quest to determine whether AI is conscious (via NYT) — The Dispatch (Dispatch Faith)</description>
-      <itunes:summary>A quiet Sunday: in tech, a sharp reframe on how far along the energy transition really is, plus a five-lens framework for arguing about AI consciousness. Nothing new on AI in government today. In the grab bag, a New York Times story about Anthropic co-founder Chris Olah's effort to figure out whether Claude might be conscious — and whether it might be suffering — which plays the consciousness framework from the tech segment out in real life.
-
-In this episode:
-• The transition is hiding in plain sight — Exponential View
-• Could AI be conscious? — Exponential View
-• Chris Olah's spiritual quest to determine whether AI is conscious (via NYT) — The Dispatch (Dispatch Faith)</itunes:summary>
-      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-04.mp3" length="3623073" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-04.mp3#3623073</guid>
-      <pubDate>Sun, 04 Oct 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>4:47</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
