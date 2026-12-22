@@ -22,7 +22,31 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 21 Dec 2026 15:08:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:08:35 +0000</lastBuildDate>
+    <item>
+      <title>Daily Update — December 22, 2026</title>
+      <description>A light tech day, so we go straight to AI in government: New York used an AI coding tool to flag more than five hundred outdated rules and fees, Congress notices that America's frontier AI standards body runs on pocket change, and a closer look at HHS's forty-two billion dollar Medicare savings claim. In the grab bag: Matt Yglesias on the myth that moderation doesn't matter, a proposal to pay stay-at-home parents through child care subsidies, and Greenland's contingency plan for a US kidnapping of its prime minister.
+
+In this episode:
+• New York reports using AI to identify 500+ outdated rules, fees — Route Fifty (Google Alert)
+• HHS claims over $42 billion in fiscal 2025 Medicare savings — Government Executive (Google Alert)
+• Committees probe NOAA satellites, AI standards body / AI-powered cyberattacks on federal agencies — AIP Science Policy News
+• The seven biggest myths about American politics — Slow Boring (Matt Yglesias)
+• Congress Rewrites College Sports (HHS child care proposal; Greenland contingency planning) — The Dispatch</description>
+      <itunes:summary>A light tech day, so we go straight to AI in government: New York used an AI coding tool to flag more than five hundred outdated rules and fees, Congress notices that America's frontier AI standards body runs on pocket change, and a closer look at HHS's forty-two billion dollar Medicare savings claim. In the grab bag: Matt Yglesias on the myth that moderation doesn't matter, a proposal to pay stay-at-home parents through child care subsidies, and Greenland's contingency plan for a US kidnapping of its prime minister.
+
+In this episode:
+• New York reports using AI to identify 500+ outdated rules, fees — Route Fifty (Google Alert)
+• HHS claims over $42 billion in fiscal 2025 Medicare savings — Government Executive (Google Alert)
+• Committees probe NOAA satellites, AI standards body / AI-powered cyberattacks on federal agencies — AIP Science Policy News
+• The seven biggest myths about American politics — Slow Boring (Matt Yglesias)
+• Congress Rewrites College Sports (HHS child care proposal; Greenland contingency planning) — The Dispatch</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-22.mp3" length="7572162" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-22.mp3#7572162</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>10:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily Update — December 21, 2026</title>
       <description>In tech, ChinAI looks inside China's booming market for 'Ego data,' where workers wear head cameras to record their own skilled labor so robots can learn it, and what the pay really works out to. In AI in government, Don Moynihan's year-end picks, including the 'Clicktatorship' and the rise of the 'manifestbro' tech contractor. And in the grab bag, Noah Smith on grief, archives, and why the Universe has memory now, plus Matt Yglesias on what we still don't know about housing supply.
@@ -1047,32 +1071,6 @@ In this episode:
       <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-06.mp3#6313581</guid>
       <pubDate>Tue, 06 Oct 2026 12:00:00 +0000</pubDate>
       <itunes:duration>8:32</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Daily Update — October 05, 2026</title>
-      <description>Today: why people say they hate AI yet can't stop using it, plus a new benchmark on how well AI can run an actual science lab and a sharp note on agent-swarm scaling; a quiet day for AI-in-government news save one striking poll on distrust of industry self-policing; and in the grab bag, Noah Smith takes on Paul Krugman over whether the AI boom is actually helping regular Americans, plus a reframe of Trump's new student loan rule.
-
-In this episode:
-• People really hate AI, so why can't they get enough? — MIT Technology Review: The Download
-• Import AI 475: Swarm scaling; Google DeepMind watermarks biology; and the AI science economy — Import AI (Jack Clark)
-• ChinAI #376: Around the Horn (27th episode) — ChinAI (Jeff Ding)
-• Import AI 475: Swarm scaling; Google DeepMind watermarks biology; and the AI science economy — Import AI (Jack Clark)
-• What the AI boom is doing for Americans — Noahpinion (Noah Smith)
-• Trump's new student loan rule is fine — Slow Boring (Matt Yglesias)</description>
-      <itunes:summary>Today: why people say they hate AI yet can't stop using it, plus a new benchmark on how well AI can run an actual science lab and a sharp note on agent-swarm scaling; a quiet day for AI-in-government news save one striking poll on distrust of industry self-policing; and in the grab bag, Noah Smith takes on Paul Krugman over whether the AI boom is actually helping regular Americans, plus a reframe of Trump's new student loan rule.
-
-In this episode:
-• People really hate AI, so why can't they get enough? — MIT Technology Review: The Download
-• Import AI 475: Swarm scaling; Google DeepMind watermarks biology; and the AI science economy — Import AI (Jack Clark)
-• ChinAI #376: Around the Horn (27th episode) — ChinAI (Jeff Ding)
-• Import AI 475: Swarm scaling; Google DeepMind watermarks biology; and the AI science economy — Import AI (Jack Clark)
-• What the AI boom is doing for Americans — Noahpinion (Noah Smith)
-• Trump's new student loan rule is fine — Slow Boring (Matt Yglesias)</itunes:summary>
-      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-05.mp3" length="6003873" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-05.mp3#6003873</guid>
-      <pubDate>Mon, 05 Oct 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>8:06</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
