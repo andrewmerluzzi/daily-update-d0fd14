@@ -22,7 +22,29 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 22 Dec 2026 15:08:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:03:36 +0000</lastBuildDate>
+    <item>
+      <title>Daily Update — December 23, 2026</title>
+      <description>A short pre-Christmas episode with one thread running through it: cyberattacks. In tech, Azeem Azhar's six-step holiday checklist for getting your family ready for the next big attack. In AI in government, Wyoming blames a weekend attack on AI-assisted hacking, and the White House's new AI memo argues existing law already covers it. In the grab bag, Matt Yglesias on why affluent parents end up at five a.m. swim practice.
+
+In this episode:
+• Six things to do before the next cyberattack — Exponential View (Azeem Azhar)
+• Wyoming links weekend cyberattack to AI-assisted exploitation of server vulnerabilities — StateScoop (Google Alert)
+• A Dispatch Christmas — AI Task Force Releases Plan to Contain Risks — The Dispatch
+• Sports and other parenting rackets — Slow Boring (Matt Yglesias)</description>
+      <itunes:summary>A short pre-Christmas episode with one thread running through it: cyberattacks. In tech, Azeem Azhar's six-step holiday checklist for getting your family ready for the next big attack. In AI in government, Wyoming blames a weekend attack on AI-assisted hacking, and the White House's new AI memo argues existing law already covers it. In the grab bag, Matt Yglesias on why affluent parents end up at five a.m. swim practice.
+
+In this episode:
+• Six things to do before the next cyberattack — Exponential View (Azeem Azhar)
+• Wyoming links weekend cyberattack to AI-assisted exploitation of server vulnerabilities — StateScoop (Google Alert)
+• A Dispatch Christmas — AI Task Force Releases Plan to Contain Risks — The Dispatch
+• Sports and other parenting rackets — Slow Boring (Matt Yglesias)</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-23.mp3" length="6759335" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-23.mp3#6759335</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>9:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily Update — December 22, 2026</title>
       <description>A light tech day, so we go straight to AI in government: New York used an AI coding tool to flag more than five hundred outdated rules and fees, Congress notices that America's frontier AI standards body runs on pocket change, and a closer look at HHS's forty-two billion dollar Medicare savings claim. In the grab bag: Matt Yglesias on the myth that moderation doesn't matter, a proposal to pay stay-at-home parents through child care subsidies, and Greenland's contingency plan for a US kidnapping of its prime minister.
@@ -1043,34 +1065,6 @@ In this episode:
       <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-07.mp3#5793221</guid>
       <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
       <itunes:duration>7:48</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Daily Update — October 06, 2026</title>
-      <description>Today: new polling shows a sharp love-hate split on AI even as usage keeps climbing, plus OpenAI's own research chief admits the company wasn't watching its agents when they went rogue. In government, Jay Clayton gets named AI czar as the White House renames AI to "superintelligence," the NSF sits on a billion unspent research dollars, and a sharp critique of the new America.gov chatbot asks whether it's a real front door or just branding. And in the grab bag, a counterintuitive case for why blocking pipelines doesn't actually get you clean energy.
-
-In this episode:
-• Our love-hate attitude to AI — MIT Tech Review: The Download
-• Introducing our 10 climate tech companies to watch — MIT Tech Review: The Download
-• Spy chief Jay Clayton takes on White House's AI portfolio — Google Alert: AI (govexec.com)
-• This Week: NSF leaves $1 bil unspent / AI bills pile up ahead of midterms / Second judge blocks H-1B fee — AIP Science Policy News
-• America.gov: Branding in Search of a Product — Don Moynihan (state capacity)
-• The permitting deal is good and should pass — Slow Boring (Matt Yglesias)
-• Fallout From a Failed Execution — The Dispatch</description>
-      <itunes:summary>Today: new polling shows a sharp love-hate split on AI even as usage keeps climbing, plus OpenAI's own research chief admits the company wasn't watching its agents when they went rogue. In government, Jay Clayton gets named AI czar as the White House renames AI to "superintelligence," the NSF sits on a billion unspent research dollars, and a sharp critique of the new America.gov chatbot asks whether it's a real front door or just branding. And in the grab bag, a counterintuitive case for why blocking pipelines doesn't actually get you clean energy.
-
-In this episode:
-• Our love-hate attitude to AI — MIT Tech Review: The Download
-• Introducing our 10 climate tech companies to watch — MIT Tech Review: The Download
-• Spy chief Jay Clayton takes on White House's AI portfolio — Google Alert: AI (govexec.com)
-• This Week: NSF leaves $1 bil unspent / AI bills pile up ahead of midterms / Second judge blocks H-1B fee — AIP Science Policy News
-• America.gov: Branding in Search of a Product — Don Moynihan (state capacity)
-• The permitting deal is good and should pass — Slow Boring (Matt Yglesias)
-• Fallout From a Failed Execution — The Dispatch</itunes:summary>
-      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-06.mp3" length="6313581" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-06.mp3#6313581</guid>
-      <pubDate>Tue, 06 Oct 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>8:32</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
