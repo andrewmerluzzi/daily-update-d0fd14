@@ -22,7 +22,33 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Wed, 23 Dec 2026 15:03:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:04:46 +0000</lastBuildDate>
+    <item>
+      <title>Daily Update — December 24, 2026</title>
+      <description>In tech, Azeem Azhar on the widening gap between AI's pace and our institutions, and why markets fell the day AI helped crack the Riemann hypothesis. In AI in government, the SNAP executive order that undoes Congress's Farm Bill relief, a surprising finding about who's put off by AI in public-sector hiring, and Connecticut's tiny new data center. In the grab bag, Scott Lincicome's 'populist two-step' on housing, plus Noah Smith and Arvind Subramanian on why India's firms stay small.
+
+In this episode:
+• The exponential gap in 2027 — Exponential View (Azeem Azhar)
+• The Grinch Who Stole SNAP — Don Moynihan (state capacity)
+• Report: AI as a tool to address hiring snags in the public sector — Route Fifty
+• Connecticut Plans New Data Center to Serve State Agencies — GovTech
+• Vance Dances the Populist Two-Step — The Dispatch
+• Noah and Arvind Subramanian talk about India — Noahpinion (Noah Smith)</description>
+      <itunes:summary>In tech, Azeem Azhar on the widening gap between AI's pace and our institutions, and why markets fell the day AI helped crack the Riemann hypothesis. In AI in government, the SNAP executive order that undoes Congress's Farm Bill relief, a surprising finding about who's put off by AI in public-sector hiring, and Connecticut's tiny new data center. In the grab bag, Scott Lincicome's 'populist two-step' on housing, plus Noah Smith and Arvind Subramanian on why India's firms stay small.
+
+In this episode:
+• The exponential gap in 2027 — Exponential View (Azeem Azhar)
+• The Grinch Who Stole SNAP — Don Moynihan (state capacity)
+• Report: AI as a tool to address hiring snags in the public sector — Route Fifty
+• Connecticut Plans New Data Center to Serve State Agencies — GovTech
+• Vance Dances the Populist Two-Step — The Dispatch
+• Noah and Arvind Subramanian talk about India — Noahpinion (Noah Smith)</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-24.mp3" length="7381259" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-24.mp3#7381259</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>10:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily Update — December 23, 2026</title>
       <description>A short pre-Christmas episode with one thread running through it: cyberattacks. In tech, Azeem Azhar's six-step holiday checklist for getting your family ready for the next big attack. In AI in government, Wyoming blames a weekend attack on AI-assisted hacking, and the White House's new AI memo argues existing law already covers it. In the grab bag, Matt Yglesias on why affluent parents end up at five a.m. swim practice.
@@ -1037,34 +1063,6 @@ In this episode:
       <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-08.mp3#7354925</guid>
       <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
       <itunes:duration>9:58</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Daily Update — October 7, 2026</title>
-      <description>Today: a serious new push inside AI labs to cap how intelligent models are allowed to become, plus a strange split emerging between "machine math" and "human math." Then, AI in government, where a viral resignation letter from a former Anthropic employee is reigniting Washington's existential-risk debate. Finally, the grab bag: a data fight over whether extreme weather is really getting worse, and a sharp argument about immigration, assimilation, and American identity.
-
-In this episode:
-• Does intelligence need a hard cap? — Platformer (Casey Newton)
-• Slinking back to X — Platformer (Casey Newton)
-• What is left to do — Exponential View (Azeem Azhar)
-• OpenAI has released 377 new math findings — MIT Tech Review: The Download
-• AI's Existential Threat, 'Insider' AI Agents, and More — Brookings TechTank
-• Extreme Weather Shouldn't Be a Political Football — The Dispatch (Dispatch Energy)
-• There is no "Indian Question" — Noahpinion (Noah Smith)</description>
-      <itunes:summary>Today: a serious new push inside AI labs to cap how intelligent models are allowed to become, plus a strange split emerging between "machine math" and "human math." Then, AI in government, where a viral resignation letter from a former Anthropic employee is reigniting Washington's existential-risk debate. Finally, the grab bag: a data fight over whether extreme weather is really getting worse, and a sharp argument about immigration, assimilation, and American identity.
-
-In this episode:
-• Does intelligence need a hard cap? — Platformer (Casey Newton)
-• Slinking back to X — Platformer (Casey Newton)
-• What is left to do — Exponential View (Azeem Azhar)
-• OpenAI has released 377 new math findings — MIT Tech Review: The Download
-• AI's Existential Threat, 'Insider' AI Agents, and More — Brookings TechTank
-• Extreme Weather Shouldn't Be a Political Football — The Dispatch (Dispatch Energy)
-• There is no "Indian Question" — Noahpinion (Noah Smith)</itunes:summary>
-      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-07.mp3" length="5793221" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-07.mp3#5793221</guid>
-      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>7:48</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
