@@ -22,7 +22,23 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 24 Dec 2026 15:04:46 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 17:35:16 +0000</lastBuildDate>
+    <item>
+      <title>Daily Update — December 25, 2026</title>
+      <description>A short Christmas Day edition. Tech and AI in government are quiet with nothing new in the inbox, so the grab bag carries the show: Matt Yglesias at Slow Boring argues for giving ten percent of your income to effective charities. His case is that democratic politics is built in a way that can't fully serve the global poor, animals, or future generations, and that charity helping legitimize capitalism is actually a good thing. Note that the post was sponsored by Giving What We Can.
+
+In this episode:
+• I'm giving what I can and you should too — Slow Boring (Matt Yglesias)</description>
+      <itunes:summary>A short Christmas Day edition. Tech and AI in government are quiet with nothing new in the inbox, so the grab bag carries the show: Matt Yglesias at Slow Boring argues for giving ten percent of your income to effective charities. His case is that democratic politics is built in a way that can't fully serve the global poor, animals, or future generations, and that charity helping legitimize capitalism is actually a good thing. Note that the post was sponsored by Giving What We Can.
+
+In this episode:
+• I'm giving what I can and you should too — Slow Boring (Matt Yglesias)</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-25.mp3" length="3057889" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-25.mp3#3057889</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>4:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily Update — December 24, 2026</title>
       <description>In tech, Azeem Azhar on the widening gap between AI's pace and our institutions, and why markets fell the day AI helped crack the Riemann hypothesis. In AI in government, the SNAP executive order that undoes Congress's Farm Bill relief, a surprising finding about who's put off by AI in public-sector hiring, and Connecticut's tiny new data center. In the grab bag, Scott Lincicome's 'populist two-step' on housing, plus Noah Smith and Arvind Subramanian on why India's firms stay small.
@@ -1033,36 +1049,6 @@ In this episode:
       <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-09.mp3#5170045</guid>
       <pubDate>Fri, 09 Oct 2026 12:00:00 +0000</pubDate>
       <itunes:duration>6:56</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Daily Update — October 8, 2026</title>
-      <description>Today: AI safety researchers who built the thing are now sounding alarms about it, a New York City Council hearing where the big AI labs couldn't answer a simple question about extinction risk, a Greek-ambassador corruption scandal that reads like a mob memo, and a data-driven framework for reading next month's midterms.
-
-In this episode:
-• AI breakthroughs in robotics won't change your life any time soon — MIT Technology Review: The Download
-• "We grew a mind" — departing OpenAI safety lead on emergent capabilities — MIT Technology Review: The Download
-• Leading AI companies fail to impress at City Council AI hearing — Google Alert: AI (route-fifty.com)
-• Federal Appeals Court Pauses Minnesota 'Nudification' Ban — Google Alert: AI (govtech.com)
-• Aurora, Colo., Mayor Says Hyperscale Data Center Must Be Stopped — Google Alert: AI (govtech.com)
-• Honey please I need you to get this done for me today — Don Moynihan (state capacity)
-• An honest framework for assessing electoral performance — Slow Boring (Matt Yglesias)
-• The Morning Dispatch: Attacks on Tankers in Strait Reach Highest Levels — The Dispatch</description>
-      <itunes:summary>Today: AI safety researchers who built the thing are now sounding alarms about it, a New York City Council hearing where the big AI labs couldn't answer a simple question about extinction risk, a Greek-ambassador corruption scandal that reads like a mob memo, and a data-driven framework for reading next month's midterms.
-
-In this episode:
-• AI breakthroughs in robotics won't change your life any time soon — MIT Technology Review: The Download
-• "We grew a mind" — departing OpenAI safety lead on emergent capabilities — MIT Technology Review: The Download
-• Leading AI companies fail to impress at City Council AI hearing — Google Alert: AI (route-fifty.com)
-• Federal Appeals Court Pauses Minnesota 'Nudification' Ban — Google Alert: AI (govtech.com)
-• Aurora, Colo., Mayor Says Hyperscale Data Center Must Be Stopped — Google Alert: AI (govtech.com)
-• Honey please I need you to get this done for me today — Don Moynihan (state capacity)
-• An honest framework for assessing electoral performance — Slow Boring (Matt Yglesias)
-• The Morning Dispatch: Attacks on Tankers in Strait Reach Highest Levels — The Dispatch</itunes:summary>
-      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-08.mp3" length="7354925" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-08.mp3#7354925</guid>
-      <pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>9:58</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
