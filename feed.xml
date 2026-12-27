@@ -22,7 +22,25 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sat, 26 Dec 2026 22:57:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:08:03 +0000</lastBuildDate>
+    <item>
+      <title>Daily Update — December 27, 2026</title>
+      <description>A short holiday-week episode. In tech, Azeem Azhar's year-end picks and his argument against the idea of a single all-powerful AI, in favor of a 'society of AI.' No AI-in-government news today. In the grab bag, a religion reporter argues that paganism is quietly having a revival alongside Christianity's moment with Gen Z.
+
+In this episode:
+• The reads that shaped our 2026 — Exponential View (Azeem Azhar)
+• Pagans Are Having a Revival Too — The Dispatch</description>
+      <itunes:summary>A short holiday-week episode. In tech, Azeem Azhar's year-end picks and his argument against the idea of a single all-powerful AI, in favor of a 'society of AI.' No AI-in-government news today. In the grab bag, a religion reporter argues that paganism is quietly having a revival alongside Christianity's moment with Gen Z.
+
+In this episode:
+• The reads that shaped our 2026 — Exponential View (Azeem Azhar)
+• Pagans Are Having a Revival Too — The Dispatch</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-27.mp3" length="3727773" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-27.mp3#3727773</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>4:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily Update — December 26, 2026</title>
       <description>A short holiday edition. In tech, Azeem Azhar of Exponential View argues AI could reverse the decades-long slowdown in science, and asks whether AI can ever develop real scientific taste. AI in government is quiet today. In the grab bag, Noah Smith argues that tougher chip export controls make war with China less likely, not more, and takes apart the Japan nineteen forty-one analogy.
@@ -1015,30 +1033,6 @@ In this episode:
       <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-13.mp3#6777516</guid>
       <pubDate>Tue, 13 Oct 2026 12:00:00 +0000</pubDate>
       <itunes:duration>9:10</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Daily Update — October 10, 2026</title>
-      <description>Today: Azeem Azhar spends a week working by voice alone, using a new AI agent instead of a laptop. Then, AI in government — Raleigh's agentic help desk bot posts real numbers, Casper approves AI bodycams with almost no public debate, and Hillsboro moves to cap data centers after a tax-break stunt backfires, all against New York state senator Kristen Gonzalez's fight to regulate AI. No grab bag today — nothing else cleared the bar.
-
-In this episode:
-• The end of screen time — Exponential View (Azeem Azhar)
-• Kristen Gonzalez and the fight to regulate AI — Route Fifty
-• This New Raleigh, N.C., IT Help Desk Agent Is, Well, Agentic — Government Technology
-• In Casper, Wyo., a Green Light for AI Police Bodycams — Government Technology
-• Hillsboro, Ore., Moves to Restrict Land for Data Centers — Government Technology</description>
-      <itunes:summary>Today: Azeem Azhar spends a week working by voice alone, using a new AI agent instead of a laptop. Then, AI in government — Raleigh's agentic help desk bot posts real numbers, Casper approves AI bodycams with almost no public debate, and Hillsboro moves to cap data centers after a tax-break stunt backfires, all against New York state senator Kristen Gonzalez's fight to regulate AI. No grab bag today — nothing else cleared the bar.
-
-In this episode:
-• The end of screen time — Exponential View (Azeem Azhar)
-• Kristen Gonzalez and the fight to regulate AI — Route Fifty
-• This New Raleigh, N.C., IT Help Desk Agent Is, Well, Agentic — Government Technology
-• In Casper, Wyo., a Green Light for AI Police Bodycams — Government Technology
-• Hillsboro, Ore., Moves to Restrict Land for Data Centers — Government Technology</itunes:summary>
-      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-10.mp3" length="4676019" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-10.mp3#4676019</guid>
-      <pubDate>Sat, 10 Oct 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>6:15</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
