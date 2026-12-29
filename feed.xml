@@ -22,7 +22,29 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 28 Dec 2026 21:27:31 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:11:34 +0000</lastBuildDate>
+    <item>
+      <title>Daily Update — December 29, 2026</title>
+      <description>A short holiday-week episode. Tech is quiet; in AI in government, California's Department of Technology folds its generative AI reviews into a single five-factor risk process and stops collecting low-risk assessments. In the grab bag: the 'trilemma' argument that Medicare for All is still a slogan rather than a plan, how AI hardware imports pushed the trade deficit to a record, where TikTok's three-hundred-million-dollar settlement ended up, and Matt Yglesias on why even a dominant team isn't an eighty-percent bet.
+
+In this episode:
+• California revises AI oversight rules as agencies prepare for emerging technologies — StateScoop (via Google Alert)
+• “Medicare for All” is still just a slogan, not a plan — Noahpinion (Noah Smith)
+• Trump’s Cuba Strike (trade deficit and TikTok funds items) — The Dispatch
+• Reviewing my 2026 predictions — Slow Boring (Matt Yglesias)</description>
+      <itunes:summary>A short holiday-week episode. Tech is quiet; in AI in government, California's Department of Technology folds its generative AI reviews into a single five-factor risk process and stops collecting low-risk assessments. In the grab bag: the 'trilemma' argument that Medicare for All is still a slogan rather than a plan, how AI hardware imports pushed the trade deficit to a record, where TikTok's three-hundred-million-dollar settlement ended up, and Matt Yglesias on why even a dominant team isn't an eighty-percent bet.
+
+In this episode:
+• California revises AI oversight rules as agencies prepare for emerging technologies — StateScoop (via Google Alert)
+• “Medicare for All” is still just a slogan, not a plan — Noahpinion (Noah Smith)
+• Trump’s Cuba Strike (trade deficit and TikTok funds items) — The Dispatch
+• Reviewing my 2026 predictions — Slow Boring (Matt Yglesias)</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-29.mp3" length="6047133" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-29.mp3#6047133</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>8:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily Update — December 28, 2026</title>
       <description>Tech: Exponential View reruns its solar forecast with real battery learning curves, finding a split between sun-timed industries and green molecules, plus a quick note on the chip export bill Trump is letting become law unsigned. AI in Government: science agencies end the year leaderless, a judge finds the Energy Department targeted blue-state researchers, and Don Moynihan on the difference between lying well and lying badly about the Cuba strike. Grab bag: Noah Smith's contrarian case that Japan Inc. is built for the AI era, and Matt Yglesias's surprisingly un-open twenty twenty-eight Democratic field.
@@ -1009,34 +1031,6 @@ In this episode:
       <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-15.mp3#8158348</guid>
       <pubDate>Thu, 15 Oct 2026 12:00:00 +0000</pubDate>
       <itunes:duration>11:05</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Daily Update — October 14, 2026</title>
-      <description>Tech: the Pentagon's seventy-three-million-dollar push for shelf-stable blood, and the strange case of the OpenAI engineer charged with bugging a conference room, plus a detail about how he was caught. AI in government: Michael Lewis's new DOGE book 'Blockers' as read by Don Moynihan, California's 'No Robo Bosses' law, and an AI-built survey showing most New York school districts have no AI policy. Grab bag: the International Monetary Fund credits the AI boom with propping up global growth, and Matt Yglesias on what selective immigration would actually look like.
-
-In this episode:
-• The US military's race to make fake blood — MIT Tech Review: The Download
-• FBI arrests OpenAI engineer accused of bugging conference room — MIT Tech Review: The Download / The Dispatch
-• Blockers and Grifters — Don Moynihan (state capacity)
-• California takes major step to regulate AI in the workplace — Google Alert: AI (route-fifty.com)
-• We tried to collect every New York school district's AI policy. Most didn't have one — Google Alert: AI (route-fifty.com)
-• IMF lifts global growth forecast, crediting the AI boom — The Dispatch
-• The right-wing obsession with "The Indian Question" — Slow Boring (Matt Yglesias)</description>
-      <itunes:summary>Tech: the Pentagon's seventy-three-million-dollar push for shelf-stable blood, and the strange case of the OpenAI engineer charged with bugging a conference room, plus a detail about how he was caught. AI in government: Michael Lewis's new DOGE book 'Blockers' as read by Don Moynihan, California's 'No Robo Bosses' law, and an AI-built survey showing most New York school districts have no AI policy. Grab bag: the International Monetary Fund credits the AI boom with propping up global growth, and Matt Yglesias on what selective immigration would actually look like.
-
-In this episode:
-• The US military's race to make fake blood — MIT Tech Review: The Download
-• FBI arrests OpenAI engineer accused of bugging conference room — MIT Tech Review: The Download / The Dispatch
-• Blockers and Grifters — Don Moynihan (state capacity)
-• California takes major step to regulate AI in the workplace — Google Alert: AI (route-fifty.com)
-• We tried to collect every New York school district's AI policy. Most didn't have one — Google Alert: AI (route-fifty.com)
-• IMF lifts global growth forecast, crediting the AI boom — The Dispatch
-• The right-wing obsession with "The Indian Question" — Slow Boring (Matt Yglesias)</itunes:summary>
-      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-14.mp3" length="8558649" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-14.mp3#8558649</guid>
-      <pubDate>Wed, 14 Oct 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>11:39</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
