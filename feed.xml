@@ -22,7 +22,27 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 29 Dec 2026 18:00:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:21:07 +0000</lastBuildDate>
+    <item>
+      <title>Daily Update — December 30, 2026</title>
+      <description>A short holiday-week episode. In tech, Azeem Azhar's numbers on who is actually paying for AI. AI in government is quiet today. In the grab bag, Rory Johnston on why the oil market survived a year of huge shocks, plus Kyla Scanlon on what the new safe-harbor rule for private equity in 401(k)s means for your retirement account.
+
+In this episode:
+• What to watch in the AI economy in 2027 — Exponential View (Azeem Azhar)
+• The Iran War Didn't Break Global Oil Markets — The Dispatch (Dispatch Energy, Rory Johnston)
+• Understanding the Risks of Private Equity in Your 401(k) — The Dispatch (Dispatch Markets, Kyla Scanlon)</description>
+      <itunes:summary>A short holiday-week episode. In tech, Azeem Azhar's numbers on who is actually paying for AI. AI in government is quiet today. In the grab bag, Rory Johnston on why the oil market survived a year of huge shocks, plus Kyla Scanlon on what the new safe-harbor rule for private equity in 401(k)s means for your retirement account.
+
+In this episode:
+• What to watch in the AI economy in 2027 — Exponential View (Azeem Azhar)
+• The Iran War Didn't Break Global Oil Markets — The Dispatch (Dispatch Energy, Rory Johnston)
+• Understanding the Risks of Private Equity in Your 401(k) — The Dispatch (Dispatch Markets, Kyla Scanlon)</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-30.mp3" length="5854663" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-30.mp3#5854663</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>7:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily Update — December 29, 2026</title>
       <description>A short holiday-week episode. Tech is quiet; in AI in government, California's Department of Technology folds its generative AI reviews into a single five-factor risk process and stops collecting low-risk assessments. In the grab bag: the 'trilemma' argument that Medicare for All is still a slogan rather than a plan, how AI hardware imports pushed the trade deficit to a record, where TikTok's three-hundred-million-dollar settlement ended up, and Matt Yglesias on why even a dominant team isn't an eighty-percent bet.
@@ -1005,32 +1025,6 @@ In this episode:
       <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-16.mp3#7919798</guid>
       <pubDate>Fri, 16 Oct 2026 12:00:00 +0000</pubDate>
       <itunes:duration>10:45</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Daily Update — October 15, 2026</title>
-      <description>Tech: eight states sue OpenAI using the consumer-protection playbook that beat Meta, and slip in a demand to ban self-improving AI, plus pig kidneys revived after a year in deep freeze. AI in government: Denver's council votes to unplug its 311 chatbot Sunny while Plano, Texas spends nearly as much on AI governance software as on ChatGPT itself. The grab bag: Noah Smith on why AI debt makes the railroad-bust comparison newly relevant, and Matt Yglesias on why activists pick fights with their own allies.
-
-In this episode:
-• The states come for OpenAI — Platformer (Casey Newton)
-• Pig kidneys that were frozen for a year have been brought back to life; OpenAI's automated researcher — MIT Tech Review: The Download
-• Denver AI Chatbot 'Sunny' May Go Dark After Contract Vote — Google Alert: AI (govtech.com)
-• Plano, Texas, OKs Spending $390K for Citywide AI Initiative — Google Alert: AI (govtech.com)
-• AI vs. the railroads — Noahpinion (Noah Smith)
-• Why anti-Israel protestors are targeting New York's anti-Zionist mayor — Slow Boring (Matt Yglesias)</description>
-      <itunes:summary>Tech: eight states sue OpenAI using the consumer-protection playbook that beat Meta, and slip in a demand to ban self-improving AI, plus pig kidneys revived after a year in deep freeze. AI in government: Denver's council votes to unplug its 311 chatbot Sunny while Plano, Texas spends nearly as much on AI governance software as on ChatGPT itself. The grab bag: Noah Smith on why AI debt makes the railroad-bust comparison newly relevant, and Matt Yglesias on why activists pick fights with their own allies.
-
-In this episode:
-• The states come for OpenAI — Platformer (Casey Newton)
-• Pig kidneys that were frozen for a year have been brought back to life; OpenAI's automated researcher — MIT Tech Review: The Download
-• Denver AI Chatbot 'Sunny' May Go Dark After Contract Vote — Google Alert: AI (govtech.com)
-• Plano, Texas, OKs Spending $390K for Citywide AI Initiative — Google Alert: AI (govtech.com)
-• AI vs. the railroads — Noahpinion (Noah Smith)
-• Why anti-Israel protestors are targeting New York's anti-Zionist mayor — Slow Boring (Matt Yglesias)</itunes:summary>
-      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-15.mp3" length="8158348" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-15.mp3#8158348</guid>
-      <pubDate>Thu, 15 Oct 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>11:05</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
