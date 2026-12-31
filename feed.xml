@@ -22,7 +22,27 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Wed, 30 Dec 2026 20:21:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:03:33 +0000</lastBuildDate>
+    <item>
+      <title>Daily Update — December 31, 2026</title>
+      <description>A short New Year's Eve episode. Tech is quiet; in AI in government, Don Moynihan's year-end picks contrast DOGE with the civic tech movement, flag the under-watched contractor state, and pitch a Cabinet department for government modernization. In the grab bag, Noah Smith argues the literary world's stance on AI writing has become incoherent, and Matt Yglesias makes the case that lying is the most overrated strategy in politics.
+
+In this episode:
+• Best of "Can We Still Govern?" 2026: Personal Favorites — Don Moynihan (state capacity)
+• Let people write with AI — Noahpinion (Noah Smith)
+• Lying is the most overrated strategy in politics — Slow Boring (Matt Yglesias)</description>
+      <itunes:summary>A short New Year's Eve episode. Tech is quiet; in AI in government, Don Moynihan's year-end picks contrast DOGE with the civic tech movement, flag the under-watched contractor state, and pitch a Cabinet department for government modernization. In the grab bag, Noah Smith argues the literary world's stance on AI writing has become incoherent, and Matt Yglesias makes the case that lying is the most overrated strategy in politics.
+
+In this episode:
+• Best of "Can We Still Govern?" 2026: Personal Favorites — Don Moynihan (state capacity)
+• Let people write with AI — Noahpinion (Noah Smith)
+• Lying is the most overrated strategy in politics — Slow Boring (Matt Yglesias)</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-31.mp3" length="6952119" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-12-31.mp3#6952119</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>9:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily Update — December 30, 2026</title>
       <description>A short holiday-week episode. In tech, Azeem Azhar's numbers on who is actually paying for AI. AI in government is quiet today. In the grab bag, Rory Johnston on why the oil market survived a year of huge shocks, plus Kyla Scanlon on what the new safe-harbor rule for private equity in 401(k)s means for your retirement account.
@@ -997,34 +1017,6 @@ In this episode:
       <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-17.mp3#1432857</guid>
       <pubDate>Sat, 17 Oct 2026 12:00:00 +0000</pubDate>
       <itunes:duration>1:45</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Daily Update — October 16, 2026</title>
-      <description>In tech: Anthropic's leaked quarterly numbers are spectacular and still a 'miss,' and Exponential View explains why markets sold off anyway, plus a hint that big enterprise customers are starting to ration AI spending. In AI in government: forty attorneys general step into Character AI's bankruptcy to protect users' chatbot conversations, the Secret Service turns to AI amid a surge in threats, and San Diego moves to require disclosure of AI-generated campaign images. In the grab bag: Scott Lincicome on Washington's growing portfolio of thirty-five corporate equity stakes and the missing law behind them.
-
-In this episode:
-• Anthropic: The agony and the ecstasy — Exponential View (Azeem Azhar)
-• The Download: AI sell-off, Accenture's Claude spending cap, AI liability and insurance — MIT Tech Review: The Download
-• Massachusetts AG Joins Effort to Protect AI Chatbot Data — Google Alert: AI (govtech.com)
-• AI offers Secret Service unique mission enhancements, official says — Google Alert: AI (govexec.com)
-• San Diego Seeks to Crack Down on AI and Shadow Campaigns — Google Alert: AI (govtech.com)
-• Playbook offers states guidance for skills-based hiring in an 'AI world' — Google Alert: AI (route-fifty.com)
-• Will Anyone Stop America's Creeping Socialism? — The Dispatch</description>
-      <itunes:summary>In tech: Anthropic's leaked quarterly numbers are spectacular and still a 'miss,' and Exponential View explains why markets sold off anyway, plus a hint that big enterprise customers are starting to ration AI spending. In AI in government: forty attorneys general step into Character AI's bankruptcy to protect users' chatbot conversations, the Secret Service turns to AI amid a surge in threats, and San Diego moves to require disclosure of AI-generated campaign images. In the grab bag: Scott Lincicome on Washington's growing portfolio of thirty-five corporate equity stakes and the missing law behind them.
-
-In this episode:
-• Anthropic: The agony and the ecstasy — Exponential View (Azeem Azhar)
-• The Download: AI sell-off, Accenture's Claude spending cap, AI liability and insurance — MIT Tech Review: The Download
-• Massachusetts AG Joins Effort to Protect AI Chatbot Data — Google Alert: AI (govtech.com)
-• AI offers Secret Service unique mission enhancements, official says — Google Alert: AI (govexec.com)
-• San Diego Seeks to Crack Down on AI and Shadow Campaigns — Google Alert: AI (govtech.com)
-• Playbook offers states guidance for skills-based hiring in an 'AI world' — Google Alert: AI (route-fifty.com)
-• Will Anyone Stop America's Creeping Socialism? — The Dispatch</itunes:summary>
-      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-16.mp3" length="7919798" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-16.mp3#7919798</guid>
-      <pubDate>Fri, 16 Oct 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>10:45</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
