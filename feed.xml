@@ -22,7 +22,23 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 31 Dec 2026 15:03:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:02:25 +0000</lastBuildDate>
+    <item>
+      <title>Daily Update — January 01, 2027</title>
+      <description>A short New Year's Day episode. Tech and AI in government were quiet, so the grab bag takes the whole show: a Noahpinion guest post asks whether time is on America's side in the Taiwan Strait, arguing that the much-cited twenty twenty-seven deadline is a modernization goal and not an invasion date, and that the long-run military balance comes down to state capacity.
+
+In this episode:
+• Is time on America's side in the Taiwan Strait? — Noahpinion (Noah Smith)</description>
+      <itunes:summary>A short New Year's Day episode. Tech and AI in government were quiet, so the grab bag takes the whole show: a Noahpinion guest post asks whether time is on America's side in the Taiwan Strait, arguing that the much-cited twenty twenty-seven deadline is a modernization goal and not an invasion date, and that the long-run military balance comes down to state capacity.
+
+In this episode:
+• Is time on America's side in the Taiwan Strait? — Noahpinion (Noah Smith)</itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2027-01-01.mp3" length="4077604" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2027-01-01.mp3#4077604</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate>
+      <itunes:duration>5:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Daily Update — December 31, 2026</title>
       <description>A short New Year's Eve episode. Tech is quiet; in AI in government, Don Moynihan's year-end picks contrast DOGE with the civic tech movement, flag the under-watched contractor state, and pitch a Cabinet department for government modernization. In the grab bag, Noah Smith argues the literary world's stance on AI writing has become incoherent, and Matt Yglesias makes the case that lying is the most overrated strategy in politics.
@@ -1001,22 +1017,6 @@ In this episode:
       <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-18.mp3#8893434</guid>
       <pubDate>Sun, 18 Oct 2026 12:00:00 +0000</pubDate>
       <itunes:duration>12:07</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Daily Update — October 17, 2026</title>
-      <description>A very quiet inbox today, so this one's short. Nothing new came in for tech or AI in government. In the grab bag, The Argument makes a quick case that liberalism should be judged by the art it makes room for, not only by its policies.
-
-In this episode:
-• Tonight: The Argument LIVE in D.C. (with Naomi Kanakia) — The Argument</description>
-      <itunes:summary>A very quiet inbox today, so this one's short. Nothing new came in for tech or AI in government. In the grab bag, The Argument makes a quick case that liberalism should be judged by the art it makes room for, not only by its policies.
-
-In this episode:
-• Tonight: The Argument LIVE in D.C. (with Naomi Kanakia) — The Argument</itunes:summary>
-      <enclosure url="https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-17.mp3" length="1432857" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://andrewmerluzzi.github.io/daily-update-d0fd14/audio/2026-10-17.mp3#1432857</guid>
-      <pubDate>Sat, 17 Oct 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>1:45</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
